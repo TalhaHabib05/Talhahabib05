@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Talha 👋
 
-<!--
-**TalhaHabib05/Talhahabib05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Engineering | Threat Detection Architecture | Offensive Security**
 
-Here are some ideas to get you started:
+I am currently specializing in Cybersecurity. My focus is on practical, hands-on offensive security and scalable defense architectures. I am actively building infrastructure, automating security tasks, and preparing for advanced enterprise environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔐 Current Focus & Projects
+* **Academic:** Commencing Cybersecurity B.S. at Howest.
+* **Development:** Architecting an automated threat detection platform integrating open-source security tooling.
+* **Offensive Security:** Expanding vulnerability research skills via TryHackMe (Completed: Web Application Basics) and structured lab environments.
+
+### 🛠️ Technical Stack
+* **Networking & Protocols:** TCP/IP, DNS, Web Server Architecture.
+* **Systems:** Linux System Administration, Command Line Troubleshooting.
+* **Current Training:** OWASP Top 10, Privilege Escalation, Network Protocol Analysis.
+
+### 📫 Let's Connect
+* **LinkedIn:** [Link to your LinkedIn Profile]
